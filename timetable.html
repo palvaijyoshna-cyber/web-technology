@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>School Timetable</title>
+
+<style>
+body {
+  font-family: Arial;
+  background: linear-gradient(135deg, #74ebd5, #9face6);
+  text-align: center;
+}
+
+h2 {
+  color: #333;
+}
+
+table {
+  border-collapse: collapse;
+  width: 85%;
+  margin: auto;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+th, td {
+  padding: 12px;
+  text-align: center;
+  border: 1px solid #ddd;
+}
+
+th {
+  background: #6c5ce7;
+  color: white;
+}
+
+/* Subject Colors */
+.english { background: #ffeaa7; }
+.maths { background: #fab1a0; }
+.science { background: #81ecec; }
+.social { background: #a29bfe; }
+.hindi { background: #fd79a8; }
+.computer { background: #55efc4; }
+.pt { background: #00cec9; }
+
+/* Break Colors */
+.short-break {
+  background: #dfe6e9;
+  font-weight: bold;
+}
+
+.long-break {
+  background: #ffeaa7;
+  font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<h2>🌈 School Timetable</h2>
+
+<table>
+<tr>
+<th>Time</th>
+<th>Mon</th>
+<th>Tue</th>
+<th>Wed</th>
+<th>Thu</th>
+<th>Fri</th>
+</tr>
+
+<tr>
+<td>9:00–9:45</td>
+<td class="english">English</td>
+<td class="maths">Maths</td>
+<td class="science">Science</td>
+<td class="english">English</td>
+<td class="social">Social</td>
+</tr>
+
+<tr>
+<td>9:45–10:30</td>
+<td class="maths">Maths</td>
+<td class="science">Science</td>
+<td class="english">English</td>
+<td class="maths">Maths</td>
+<td class="hindi">Hindi</td>
+</tr>
+
+<!-- Short Break -->
+<tr>
+<td colspan="6" class="short-break">☕ Short Break</td>
+</tr>
+
+<tr>
+<td>10:45–11:30</td>
+<td class="science">Science</td>
+<td class="english">English</td>
+<td class="maths">Maths</td>
+<td class="social">Social</td>
+<td class="english">English</td>
+</tr>
+
+<tr>
+<td>11:30–12:15</td>
+<td class="social">Social</td>
+<td class="hindi">Hindi</td>
+<td class="computer">Computer</td>
+<td class="science">Science</td>
+<td class="maths">Maths</td>
+</tr>
+
+<!-- Long Break -->
+<tr>
+<td colspan="6" class="long-break">🍱 Lunch Break</td>
+</tr>
+
+<tr>
+<td>1:00–1:45</td>
+<td class="hindi">Hindi</td>
+<td class="social">Social</td>
+<td class="science">Science</td>
+<td class="computer">Computer</td>
+<td class="pt">PT</td>
+</tr>
+
+<tr>
+<td>1:45–2:30</td>
+<td class="computer">Computer</td>
+<td class="pt">PT</td>
+<td class="social">Social</td>
+<td class="hindi">Hindi</td>
+<td class="english">Drawing</td>
+</tr>
+
+</table>
+
+</body>
+</html>
